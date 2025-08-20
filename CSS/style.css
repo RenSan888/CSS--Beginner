@@ -1,0 +1,277 @@
+/*
+this is a comment
+and a multi-line comment
+yippieee!!!!
+*/
+
+/* :root {
+    --springfrost: #87ff2a;
+} */
+
+@property --springfrost {
+    syntax: '<color>';
+    inherits: true;
+    initial-value: #87ff2a;
+}
+
+body {
+    background-image: url('./pexels-photo-998641.jpeg');
+    background-size: cover;
+    margin: 0;
+}
+
+h1, p {
+    color: beige;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.p-class {
+    color: yellow;
+    text-align: justify;
+    width: 500px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 160%;
+    font-weight: bold;
+}
+
+#p-id {
+    color: lightgreen;
+}
+
+dl.glossary dt{
+    color: orangered;
+    font-family: monospace;
+    font-size: 120%;
+}
+
+dl.glossary dd {
+    color: lightblue;
+    font-family: monospace;
+    font-size: 120%;
+}
+
+button {
+    background-color: lightgreen;
+    font-size: 120%;
+    border: 0px;
+    border-radius: 5%;
+}
+
+button:hover {
+    background-color: green;
+}
+
+p::first-letter {
+    font-size: 160%;
+}
+
+a {
+    color: powderblue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(137, 137, 155);
+}
+
+a:active {
+    color: rgb(71, 71, 80);
+}
+/*
+nav {
+    background-color: forestgreen;
+    width: 100vw;
+    padding: 1em;
+    box-sizing: border-box;
+}
+*/
+dl {
+    border: 1px dashed plum;
+}
+
+.top-container {
+    padding: 2em;
+}
+
+table {
+    margin-top: 0.3em
+}
+
+table, th, td {
+    color: beige;
+    border-bottom: 1px solid beige;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 1em;
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    height: 2.9em;
+    background-color: forestgreen;
+    position: sticky;
+    top: 0;
+}
+
+.dropdown-content {
+    display: none;
+    background-color: forestgreen;
+    position: absolute;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+li {
+    float: left;
+}
+
+li a {
+    display: block;
+    text-align: center;
+    padding: 14px 16px;
+}
+
+li a:hover{
+    background-color: darkgreen;
+}
+
+form {
+    background-color: beige;
+    padding: 0.2em;
+    width: 25%;
+}
+
+label, input {
+    display: block;
+    margin: 0.2em;
+}
+
+input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.2em;
+    outline: none;
+}
+
+input[type="text"]:focus {
+    background-color: lightblue;
+    border: 1px solid black;
+}
+
+input[type="submit"] {
+    margin-top: 0.3em;
+    width: 25%;
+    background-color: mediumaquamarine;
+    color: antiquewhite;
+    border: 0;
+    border-radius: 5%;
+}
+
+input[type="submit"]:hover {
+    background-color: green;
+}
+
+#search {
+    background-image: url(./sprite.png);
+    background-repeat: no-repeat;
+    background-size: 1.5em;
+    padding-left: 1.5em;
+}
+
+#align-template {
+    margin: auto;
+    padding: 5em 1em;
+    border: 3px solid yellow;
+}
+
+.flex-container {
+    display: flex;
+    margin-top: 1em;
+    background-color: dodgerblue;
+    /* flex-direction: column; */
+    justify-content: space-between;
+    height: 500px;
+    align-items: center;
+}
+
+.flex-item {
+    background-color: beige;
+    font-size: 3em;
+    margin: 0.5em;
+    padding: 1em;
+}
+
+.grid-container {
+    display: grid;
+    margin-top: 1em;
+    background-color: dodgerblue;
+    grid-template-columns: auto auto auto auto;
+    padding: 0.5em;
+    gap: 0.5em;
+}
+
+.grid-item {
+    background-color: beige;
+    font-size: 3em;
+    padding: 1em;
+    text-align: center;
+}
+
+#grid-header { grid-area: header; }
+#grid-menu { grid-area: menu; }
+#grid-main { grid-area: main; }
+#grid-right { grid-area: right; }
+#grid-footer { grid-area: footer; }
+
+.grid-area-container {
+    display: grid;
+    margin-top: 1em;
+    background-color: dodgerblue;
+    padding: 0.5em;
+    gap: 0.5em;
+    grid-template-areas: 
+        'header header header header header header'
+        'menu   main   main   main   main   right'
+        'menu   footer footer footer footer footer';
+}
+
+.grid-area-container div {
+    background-color: beige;
+    font-size: 3em;
+    padding: 1em;
+    text-align: center;
+}
+
+.var-color-template {
+    color: var(--springfrost);
+}
+
+@media (max-width: 992px) {
+    .grid-area-container {
+        grid-template-areas: 
+            'menu header header header header header'
+            'menu   main   main   right  right  right'
+            'menu footer footer footer footer footer';
+    }
+    .grid-area-container div {
+        font-size: 1.5em;
+        padding: 0.5em;
+    }
+    .flex-container {
+        flex-wrap: wrap;
+        height: auto;
+    }
+    .flex-item {
+        flex: 100%;
+    }
+
+}
